@@ -4,7 +4,7 @@ Live founder-level business intelligence powered by Monday.com.
 
 
 
-##  Overview
+## Overview
 
 Business AI Agent is a Streamlit-based intelligent analytics assistant that connects live to Monday.com boards and answers high-level business questions such as:
 
@@ -18,37 +18,36 @@ The system performs real-time API calls, cleans messy business data, and generat
 
 
 
-## ⚙️ Key Features
+## Key Features
 
-###  Live API Integration
+## Live API Integration
 - Connects directly to Monday.com GraphQL API
 - No preloaded or cached data
 - Every query triggers a live API call
 
-###  Data Cleaning & Resilience
+## Data Cleaning & Resilience
 Handles messy business data including:
-- ₹ currency symbols
+- currency symbols
 - Commas in numeric values
 - Missing or invalid numeric entries
 - Null values
 
 All numeric fields are safely converted before calculations.
 
-###  Business Intelligence Capabilities
+## Business Intelligence Capabilities
 - Total revenue across Deals and Work Orders boards
 - Pipeline deal count and total pipeline value
 - Sector-wise revenue performance
 - Work orders summary
 - Cross-board aggregation
 
-###  Agent Action Visibility
+## Agent Action Visibility
 Displays visible API call trace during execution:
 
 Agent Action → Calling Monday API for board: XXXXX
 
----
 
-##  Architecture Flow
+## Architecture Flow
 
 User Question  
 → Intent Detection (Rule-Based)  
@@ -57,9 +56,8 @@ User Question
 → Business Aggregation  
 → Structured Output
 
----
 
-##  Supported Queries
+## Supported Queries
 
 Example queries:
 
@@ -69,16 +67,16 @@ Example queries:
 - Show sector performance
 - Work orders summary
 
----
 
-##  Error Handling
+## Error Handling
 
 - API failure handling
 - Empty board protection
 - Missing column detection
 - Graceful fallback responses
 
----
+## Run The Application
+streamlit run app.py
 
 ## Tech Stack
 
@@ -87,7 +85,6 @@ Example queries:
 - Pandas
 - Monday.com GraphQL API
 
----
 
 ## Design Decisions
 
@@ -96,9 +93,8 @@ Example queries:
 - Automatic data normalization before aggregation
 - Transparent agent workflow
 
----
-
 ## Author
 
 Binil  
+
 AI Engineer Technical Assignment Submission
